@@ -1,5 +1,7 @@
 """Shared MCP API helper — sync and async."""
 
+from __future__ import annotations
+
 import asyncio
 import json
 import logging

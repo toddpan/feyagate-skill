@@ -1,7 +1,7 @@
 ---
 name: feyagate-midea
 description: Midea platform tools. Account/password auth, read/write device properties (AC, appliances). Set available in free 90-day trial; license required after expiry.
-version: 1.3.1
+version: 1.3.2
 metadata:
   openclaw:
     requires:

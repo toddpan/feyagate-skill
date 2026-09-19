@@ -1,7 +1,7 @@
 ---
 name: feyagate-ewelink
 description: eWeLink platform tools. Account/password auth, read/write device properties for Sonoff and eWeLink devices. Set available in free 90-day trial; license required after expiry.
-version: 1.3.1
+version: 1.3.2
 metadata:
   openclaw:
     requires:

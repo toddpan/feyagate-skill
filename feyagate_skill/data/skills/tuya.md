@@ -1,7 +1,7 @@
 ---
 name: feyagate-tuya
 description: Tuya/Smart Life platform tools. QR code auth, device DP property read/write. Set available in free 90-day trial; license required after expiry.
-version: 1.3.1
+version: 1.3.2
 metadata:
   openclaw:
     requires:

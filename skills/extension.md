@@ -1,7 +1,7 @@
 ---
 name: feyagate-extension
 description: System-level tools. Xiaozhi AI connection management, vision AI, trigger config, license, statistics, gateway info.
-version: 1.3.1
+version: 1.3.2
 metadata:
   openclaw:
     requires:

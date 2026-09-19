@@ -1,7 +1,7 @@
 ---
 name: feyagate-xiaomi
 description: Xiaomi/Mi Home platform tools. MIOT device control, OAuth auth, camera P2P, XiaoAI speaker TTS/music, scenes. Use when controlling Xiaomi devices, cameras, XiaoAI speakers, or Xiaomi scenes.
-version: 1.3.1
+version: 1.3.2
 metadata:
   openclaw:
     requires:

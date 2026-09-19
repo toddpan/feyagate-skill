@@ -295,7 +295,8 @@ class TestDoSetup:
         def mock_fota():
             raise RuntimeError("no network")
 
-        with patch("feyagate_skill.installer._fetch_fota", mock_fota):
+        with patch("feyagate_skill.installer._fetch_fota", mock_fota), \
+             patch("feyagate_skill.installer._download", side_effect=RuntimeError("download failed")):
             result = do_setup(str(install_dir))
         assert result is False
 
@@ -307,6 +308,7 @@ class TestDoSetup:
             return [{"type": "some-other-type", "version": "1.0",
                      "url": "http://x", "md5": "a"}]
 
-        with patch("feyagate_skill.installer._fetch_fota", mock_fota):
+        with patch("feyagate_skill.installer._fetch_fota", mock_fota), \
+             patch("feyagate_skill.installer._download", side_effect=RuntimeError("download failed")):
             result = do_setup(str(install_dir))
         assert result is False

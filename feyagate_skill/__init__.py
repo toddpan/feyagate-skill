@@ -3,13 +3,13 @@
 import os
 from pathlib import Path
 
-__version__ = "1.3.1"
+__version__ = "1.3.2"
 __author__ = "panzuji"
 
 DEFAULT_INSTALL_DIR = "~/.feyagate"
 FOTA_URL = "https://oneapi.sooncore.com/ota/fota.json"
 # Prebuilt miloco-mcp-server binaries are published as GitHub Releases.
-# The release tag matches this package version: 1.2.16 -> v1.2.16.
+# The release tag matches this package version: 1.2.19 -> v1.2.19.
 SERVER_RELEASE_REPO = "toddpan/miloco-mcp-server-releases"
 SERVER_RELEASE_BASE = (
     "https://github.com/toddpan/miloco-mcp-server-releases/releases/download"
@@ -18,18 +18,16 @@ SERVER_RELEASE_BASE = (
 # package __version__: bump this only when a new binary release exists for ALL
 # platforms (mac-x64, mac-arm64, linux-x64, win-x64). Pinned here (not buried in
 # installer.py) so it is the single obvious place to change on a binary release.
-SERVER_BINARY_VERSION = "1.2.17"
-# SHA256 checksums for miloco-mcp-server v1.2.17 binaries
+SERVER_BINARY_VERSION = "1.2.19"
+# SHA256 checksums for miloco-mcp-server v1.2.19 binaries
 VERIFY_MILOCO_CHECKSUM = True
 MILOCO_SHA256 = {
-    ("Linux", "x86_64"): "22a8022f805715107cbcff3ba42764af62222fbfb1e3b898654d66823364ccdc",
-    ("Linux", "amd64"): "22a8022f805715107cbcff3ba42764af62222fbfb1e3b898654d66823364ccdc",
-    ("Linux", "aarch64"): "b2166317867d4e4b4ef9a0c4f8554deef0132b6d3cd382e6a8acef72d689c7ca",
-    ("Linux", "arm64"): "b2166317867d4e4b4ef9a0c4f8554deef0132b6d3cd382e6a8acef72d689c7ca",
-    ("Darwin", "x86_64"): "4235171f4fda6f9edec2a5f6ff4e42750475372f0eb58965c6ca11f4a9b2132f",
-    ("Darwin", "arm64"): "473e53379fe3c609fc5f682b01b28247e8e8685dc428dfff507efbb4408b0e7d",
-    ("Windows", "AMD64"): "76a441627d5ec42a780a9fedf92d34fd5b7657b630679bbaaa92092eaf010920",
-    ("Windows", "ARM64"): "76a441627d5ec42a780a9fedf92d34fd5b7657b630679bbaaa92092eaf010920",
+    ("Linux", "x86_64"): "df4bc543a46255d7ae8b10a15b74259a35ff9cca059397320ad473b65a76ddda",
+    ("Linux", "amd64"): "df4bc543a46255d7ae8b10a15b74259a35ff9cca059397320ad473b65a76ddda",
+    ("Darwin", "x86_64"): "6943501a1c02c03d4aa58236cc7991b42573ac0eaf2b21dad0c586adba0abd7b",
+    ("Darwin", "arm64"): "352cd396edcf6c8eb88d6dd6e78add2b4930f7d251c719123738237954d90bdc",
+    ("Windows", "AMD64"): "b03ced23ec1589b2d198bbac4f934c150095409a4203981a2c4f12c8fa0c2456",
+    ("Windows", "ARM64"): "b03ced23ec1589b2d198bbac4f934c150095409a4203981a2c4f12c8fa0c2456",
 }
 # Manually maintained archive filename templates for each published
 # miloco-mcp-server build. Usually only SERVER_BINARY_VERSION needs to change;
@@ -37,12 +35,10 @@ MILOCO_SHA256 = {
 MILOCO_DOWNLOAD_FILES = {
     ("Linux", "x86_64"): "miloco-mcp-server-linux-x64-v{version}.tar.gz",
     ("Linux", "amd64"): "miloco-mcp-server-linux-x64-v{version}.tar.gz",
-    ("Linux", "aarch64"): "miloco-mcp-server-linux-arm64-v{version}.tar.gz",
-    ("Linux", "arm64"): "miloco-mcp-server-linux-arm64-v{version}.tar.gz",
-    ("Darwin", "x86_64"): "miloco-mcp-server-mac-x64-v{version}.zip",
-    ("Darwin", "arm64"): "miloco-mcp-server-mac-arm64-v{version}.zip",
-    ("Windows", "AMD64"): "miloco-mcp-server-win-x64-v{version}.zip",
-    ("Windows", "ARM64"): "miloco-mcp-server-win-x64-v{version}.zip",
+    ("Darwin", "x86_64"): "miloco-mcp-server-mac-x64-v{version}.tar.gz",
+    ("Darwin", "arm64"): "miloco-mcp-server-mac-arm64-v{version}.tar.gz",
+    ("Windows", "AMD64"): "miloco-mcp-server-{version}-windows-x64.zip",
+    ("Windows", "ARM64"): "miloco-mcp-server-{version}-windows-x64.zip",
 }
 MILOCO_DOWNLOAD_URLS = {
     key: f"{SERVER_RELEASE_BASE}/v{SERVER_BINARY_VERSION}/{template.format(version=SERVER_BINARY_VERSION)}"

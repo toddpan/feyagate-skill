@@ -1,7 +1,7 @@
 ---
 name: feyagate
 description: MCP smart home gateway for AI agents. Control Xiaomi, Tuya, Midea, eWeLink, cameras, and XiaoAI speakers via MCP protocol.
-version: 1.3.1
+version: 1.3.2
 emoji: "🏠"
 homepage: https://www.feyagate.com
 metadata:
